@@ -182,5 +182,5 @@ If you use SAM or SA-1B in your research, please use the following BibTeX entry.
 }
 ```
 Created by Jason Heise  
-Owned by Jason Heise heisejason-png Giters
+Owned by Jason Heise heisejason-png Giters https://muse.ai jason-muse-2965@muse.ai
 https://www.facebook.com  Owned by Mark Zuckerberg 
